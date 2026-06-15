@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+}
+
+main {
+  background-color: rgba(227, 193, 173, 0.85);
+  position: relative;
+  top: 25%;
+  border: 1px solid black;
+  border-radius: 8px;
+  min-width: 540px;
+  max-width: 50%;
+  margin: auto;
+  padding: 2em;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#weather-wrapper {
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  justify-content: space-between;
+}
+
+#weather-search {
+  display: flex;
+  width: 60%;
+}
+
+#search {
+  border-radius: 5px 0 0 5px;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  width: 70%;
+  height: 42px;
+}
+
+#submit {
+  border-radius: 0 5px 5px 0;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  width: 100px;
+  cursor: pointer;
+  background-color: #3498db;
+  color: white;
+}
+
+#submit:hover {
+  background-color: #2980b9;
+}
+
+#weather-data {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 5px;
+  padding: 1.5em;
+  margin-top: 20px;
+  text-align: center;
+  align-items: center;
+  gap: 12px;
+}
+
+#weather-data img {
+  border-radius: 50%;
+  background-color: lightskyblue;
+}
