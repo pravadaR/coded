@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maze Race: You vs. The Algorithm</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ---------- START SCREEN ---------- -->
+    <section id="startScreen" class="screen">
+      <h1>Maze Race 🐭🧀</h1>
+      <p class="tagline">
+        Can you find the cheese before the algorithm finds its?
+      </p>
+      <p class="explainer">
+        You and the algorithm each get the exact same maze, side by side. The
+        algorithm never takes a wrong turn - but it isn't instant either. Move
+        fast and smart, and see if you can beat it to the cheese.
+      </p>
+
+      <div class="size-picker">
+        <p class="size-label">Maze size</p>
+        <div class="size-options">
+          <button class="size-btn selected" data-size="10">Small</button>
+          <button class="size-btn" data-size="14">Medium</button>
+          <button class="size-btn" data-size="18">Large</button>
+        </div>
+      </div>
+
+      <button id="goToGameBtn" class="primary-btn">Let's Go 🏁</button>
+    </section>
+
+    <!-- ---------- GAME SCREEN ---------- -->
+    <section id="gameScreen" class="screen hidden">
+      <div class="game-header">
+        <button id="backBtn" class="ghost-btn">← Back</button>
+        <p id="timerDisplay" class="timer">Get ready...</p>
+      </div>
+
+      <div class="boards">
+        <div class="board">
+          <h2>You 🐭</h2>
+          <canvas id="playerCanvas"></canvas>
+        </div>
+        <div class="board">
+          <h2>Algorithm 🤖</h2>
+          <canvas id="algoCanvas"></canvas>
+        </div>
+
+        <div id="countdownOverlay" class="countdown hidden">
+          <span id="countdownText">3</span>
+        </div>
+      </div>
+
+      <p class="instructions">Use the arrow keys (or WASD) to move</p>
+    </section>
+
+    <!-- ---------- RESULTS SCREEN ---------- -->
+    <section id="resultsScreen" class="screen hidden">
+      <h1 id="resultsTitle">🎉</h1>
+
+      <div class="results-comparison">
+        <div class="result-card">
+          <h3>You 🐭</h3>
+          <p id="playerTimeResult">--</p>
+          <p id="playerMovesResult">--</p>
+        </div>
+        <div class="result-card">
+          <h3>Algorithm 🤖</h3>
+          <p id="algoTimeResult">--</p>
+          <p id="algoMovesResult">--</p>
+        </div>
+      </div>
+
+      <div class="results-actions">
+        <button id="playAgainBtn" class="primary-btn">Play Again 🔁</button>
+        <button id="changeSizeBtn" class="ghost-btn">Change Maze Size</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
