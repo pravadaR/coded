@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #faf3e0;
+  color: #3b2415;
+  font-family: "Trebuchet MS", sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.screen {
+  width: 100%;
+  max-width: 760px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hidden {
+  display: none !important;
+}
+
+h1 {
+  color: #6b4423;
+  margin-bottom: 6px;
+}
+
+.tagline {
+  color: #8a6e54;
+  font-size: 16px;
+  margin: 0 0 16px;
+}
+
+.explainer {
+  color: #5c4634;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 480px;
+  margin: 0 0 28px;
+}
+
+.size-picker {
+  margin-bottom: 28px;
+}
+
+.size-label {
+  font-size: 13px;
+  color: #8a6e54;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.size-options {
+  display: flex;
+  gap: 10px;
+}
+
+.size-btn {
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: 2px solid #6b4423;
+  background: #fffbf2;
+  color: #3b2415;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.size-btn.selected {
+  background: #e3963e;
+  border-color: #3b7d4f;
+}
+
+.primary-btn {
+  background: #3b7d4f;
+  color: #fff7e6;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #2a5a38;
+}
+
+.primary-btn:hover {
+  filter: brightness(1.06);
+}
+
+.primary-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #2a5a38;
+}
+
+.ghost-btn {
+  background: none;
+  border: 1px solid #8a6e54;
+  color: #6b4423;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.game-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.timer {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.boards {
+  position: relative;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.board h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #6b4423;
+}
+
+canvas {
+  background: #fffbf2;
+  border: 4px solid #6b4423;
+  border-radius: 10px;
+}
+
+.countdown {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(59, 36, 21, 0.55);
+  border-radius: 10px;
+}
+
+#countdownText {
+  font-size: 56px;
+  font-weight: bold;
+  color: #fff7e6;
+}
+
+.instructions {
+  margin-top: 16px;
+  color: #8a6e54;
+  font-size: 14px;
+}
+
+.results-comparison {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px 0 28px;
+}
+
+.result-card {
+  background: #fffbf2;
+  border: 2px solid #6b4423;
+  border-radius: 12px;
+  padding: 18px 28px;
+  min-width: 160px;
+}
+
+.result-card h3 {
+  margin: 0 0 10px;
+  color: #6b4423;
+}
+
+.result-card p {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.results-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
